@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-creativity-theme-directory Component Wiki
 
-Emacs 3D creativity theme directory
+Emacs 3D creativity theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
