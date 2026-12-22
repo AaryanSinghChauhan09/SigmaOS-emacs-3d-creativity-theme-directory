@@ -4,7 +4,7 @@ Emacs 3D creativity theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-creativity-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
